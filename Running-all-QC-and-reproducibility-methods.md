@@ -3,7 +3,7 @@
 Welcome! This repository will allow you to measure the quality and reproducibility of 3D genome data.
 It computes the following:
 
-![alt text](http://url/to/img.png)
+![alt text](http://github.com/kundajelab/3DChromatin_ReplicateQC/blob/master/Fig1_outline_2017_08_23.png)
 
 **Quality scores per sample** using
 - QuASAR-QC (part of the hifive suite at http://github.com/bxlab/hifive)
