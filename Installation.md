@@ -1,4 +1,5 @@
-Install as follows:
+Installtion
+----
 
 ```
 git clone http://github.com/kundajelab/3DChromatin_ReplicateQC
