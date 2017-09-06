@@ -31,6 +31,15 @@ install_scripts/install_3DChromatin_ReplicateQC.sh --pathtopython /path/to/your/
 
 Quick start
 ------
-Say you want to compare 2 contact maps. For this example, we will use a subset of datasets from Rao et al., 2014.
-
+Say you want to compare 2 contact maps. For this example, we will use a subset of datasets from Rao et al., 2014. 
 First, configure the files used in the example:
+
+```
+examples/configure_example.sh
+```
+
+Then run all methods (both QC and reproducibility as follows):
+
+```
+python 3DChromatin_ReplicateQC.py run_all --metadata_samples examples/metadata.samples --metadata_pairs examples/metadata.pairs --bins examples/Nodes.w40000.bed.gz --outdir examples/output 
+```
