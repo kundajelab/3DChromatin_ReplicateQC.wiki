@@ -1,5 +1,5 @@
 3DChromatin_ReplicateQC
-------
+===
 Welcome! This repository will allow you to measure the quality and reproducibility of 3D genome data.
 It computes the following:
 
@@ -16,7 +16,7 @@ This repository with a unified framework for running the QC and reproducibility 
 
 
 Installation
-----
+=====
 
 ```
 git clone http://github.com/kundajelab/3DChromatin_ReplicateQC
@@ -30,7 +30,8 @@ install_scripts/install_3DChromatin_ReplicateQC.sh --pathtopython /path/to/your/
 ```
 
 Quick start
-------
+====
+
 Say you want to compare 2 contact maps. For this example, we will use a subset of datasets from Rao et al., 2014. 
 First, configure the files used in the example:
 
@@ -45,7 +46,7 @@ python 3DChromatin_ReplicateQC.py run_all --metadata_samples examples/metadata.s
 ```
 
 Output
------
+======
 The scores are summarized in the output directory under `results/summary/`.
 
 For detailed explanations of all inputs to 3DChromatin_ReplicateQC, see the ["Inputs" section below](#inputs)
